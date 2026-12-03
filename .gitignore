@@ -1,0 +1,33 @@
+# Python and Jupyter
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+
+# Local and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Secrets
+.env
+.env.*
+.netrc
+*.pem
+*.key
+credentials.*
+secrets.*
